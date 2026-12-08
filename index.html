@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description"
+      content="Discover and explore the best hiking trails across Alberta with PrairieWeb Trails.">
+
+  <title>PrairieWeb Trails - Explore Alberta's Best Trails</title>
+
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="css/java/js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="#main" class="skip-link">Skip to content</a>
+    <div class="site-header__brand">PrairieWeb Trails</div>
+
+  <nav aria-label="Primary navigation">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#trails">Trails</a></1  li>
+        <li><a class="nav__link" href="#contact">Contact Us</a></li>
+        <li><a class="nav__link" href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+  <h1 class="visually-hidden">PrairieWeb Trails</h1>
+
+  <section id="about" aria-labelledby="about-heading">
+  <h2 id="about-heading">About</h2>
+  <p>PrairieWeb Trails helps you discover and explore the best hiking trails across Alberta.</p>
+  </section>
+
+    <section id="trails" aria-labelledby="trails-heading">
+      <h2 id="trails-heading">Trails</h2>
+      <p>Browse our curated list of Alberta trails, from easy walks to backcountry hikes.</p>
+    </section>
+
+  <section id="contact" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">Contact Us</h2>
+
+    <form id="contact-form">
+    <div class="field">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" autocomplete="name"
+                 aria-describedby="name-error" required>
+    <p id="name-error" class="field-error" aria-live="polite"></p>
+      </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email"
+                 aria-describedby="email-error" required>
+          <p id="email-error" class="field-error" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="message">Message (up to 500 characters)</label>
+          <textarea id="message" name="message" rows="4"
+                    aria-describedby="message-error" required></textarea>
+          <p id="message-error" class="field-error" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="trail-length">Preferred trail length</label>
+          <select id="trail-length" name="trail-length">
+            <option value="short" selected>Short (under 5 km)</option>
+            <option value="medium">Medium (5–15 km)</option>
+            <option value="long">Long (over 15 km)</option>
+          </select>
+        </div>
+
+        <button type="submit">Send</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">FAQ</h2>
+      <dl>
+        <dt>Any questions?</dt>
+        <dd>Call us at <a href="tel:4034034034">403-403-4034</a>.</dd>
+      </dl>
+    </section>
+  </main>
+
+   <meta name="description"
+        content="Find real-time weather and route info for beginner-friendly Alberta trails.">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://explore-alberta-trails.example.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Explore Alberta Trails - Interactive Map">
+    <meta property="og:description" content="Find real-time weather and route info for beginner-friendly Alberta trails.">
+    <meta property="og:image" content="https://explore-alberta-trails.example.com/images/hero-large.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:alt" content="A dirt hiking trail winding uphill through alpine forest toward a jagged mountain ridge">
+    <meta property="og:url" content="https://explore-alberta-trails.example.com/">
+    <meta property="og:locale" content="en_CA">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Explore Alberta Trails - Interactive Map">
+    <meta name="twitter:description" content="Find real-time weather and route info for beginner-friendly Alberta trails.">
+    <meta name="twitter:image" content="https://explore-alberta-trails.example.com/images/hero-large.jpg">
+
+    <script type="application/ld+json">
+    {"@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Explore Alberta Trails - Interactive Map",
+      "description": "Find real-time weather and route info for beginner-friendly Alberta trails.",
+      "inLanguage": "en-CA",
+      "about": 
+      {"@type": "TouristAttraction",
+        "name": "Alberta Beginner-Friendly Trails",
+        "address": 
+        {"@type": "PostalAddress",
+          "addressRegion": "Alberta",
+          "addressCountry": "CA"}}}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap"
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap">
+    </noscript>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <main id="main">
+
+    <h1>Trailhead Map &amp; Live Weather</h1>
+
+ <section class="hero" aria-label="Alberta hiking scenery">
+  <img
+    src="hero-small.jpg"
+    alt="A winding hiking trail with forest and mountains"
+    fetchpriority="high"
+    width="1365"
+    height="2048">
+</section>
+
+    <h2>Live Location</h2>
+    <section class="map-embed">
+      <div class="embed-frame">
+       <iframe
+        title="Map of a beginner-friendly Alberta trailhead near Kananaskis"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-115.20%2C50.85%2C-115.00%2C50.95&layer=mapnik&marker=50.9000%2C-115.1000"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        sandbox="allow-scripts allow-same-origin allow-popups"
+        width="100%" height="400"
+        style="border:0"></iframe>
+        </div>
+
+        <p class="embed-fallback" id="map-fallback" hidden>
+            Map preview is currently unavailable, please try again later &mdash;
+            <a href="https://www.openstreetmap.org/#map=12/50.90/-115.10" rel="noopener noreferrer" target="_blank">
+                open the trailhead location in OpenStreetMap
+        </a>.
+        </p>
+
+        <p class="embed-note">
+            Map data <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">OpenStreetMap contributors</a>.
+        </p>
+    </section>
+
+    <h3>Live Trail Weather</h3>
+    <section class="weather" aria-live="polite">
+    <div id="weather-card" class="weather-card">
+    <p class="weather-loading">Loading weather information&hellip;</p>
+    </div>
+    <p class="embed-fallback" id="weather-fallback" hidden>
+        Weather information is currently unavailable, please try again later.</p>
+    </section>
+    </div>
+    </main>
+<section class="videa-section" aria-labelledby="videa-heading">
+  <h2 id="videa-heading">Watch a video</h2>
+
+  <iframe 
+  class="trail-video"
+  src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ"
+  title="Rick Astley — Never Gonna Give You Up"
+  width="560"
+  height="315"
+  loading="lazy"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allow="encrypted-media; picture-in-picture; fullscreen"
+  allowfullscreen>
+  </iframe>
+  
+<p>
+Video not playing?
+  <a
+    href="https://www.youtube.com/watch?v=fCbVEdKmVuE"
+    target="_blank"
+    rel="noopener noreferrer">
+    Watch on YouTube
+    </a>.
+  </p>
+</section>
+
+
+
+
+
+
+    <script type="module"
+      src="script.js"></script>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 PrairieWeb Trails</p>
+  </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
